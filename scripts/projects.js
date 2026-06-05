@@ -48,6 +48,10 @@ export const projects = [
         type: 'concept'
       },
       {
+        text: 'Cutscenes',
+        type: 'concept'
+      },
+      {
         text: 'Swappable Abilities',
         type: 'concept'
       },
@@ -60,12 +64,8 @@ export const projects = [
         type: 'concept'
       },
       {
-        text: 'Melee/Projectile Hit Tracking',
-        type: 'custom'
-      },
-      {
-        text: 'Enemies as Allies',
-        type: 'custom'
+        text: 'Quests/Sidequests',
+        type: 'concept'
       },
     ],
     extraNotables: [
