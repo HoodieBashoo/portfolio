@@ -48,6 +48,10 @@ export const projects = [
         type: 'concept'
       },
       {
+        text: 'Quests',
+        type: 'concept'
+      },
+      {
         text: 'Cutscenes',
         type: 'concept'
       },
@@ -61,10 +65,6 @@ export const projects = [
       },
       {
         text: 'Buffs/Debuffs',
-        type: 'concept'
-      },
-      {
-        text: 'Quests/Sidequests',
         type: 'concept'
       },
     ],
